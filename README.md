@@ -1,203 +1,23 @@
+## Hi there 👋
 
-<!-- ═══════════════════════════════════════ -->
-<!--       KUNDANA'S PINK GITHUB PROFILE     -->
-<!-- ═══════════════════════════════════════ -->
+# 💫 About Me:
+🔭 I’m currently working on AI/ML and Web Development projects<br><br>👯 I’m looking to collaborate on Python, Web Development, and AI/ML projects<br><br>🤝 I’m looking for help with Machine Learning and Generative AI<br><br>🌱 I’m currently learning Python, Machine Learning, and Full Stack Development<br><br>💬 Ask me about Python, SQL, HTML, CSS, and AI/ML<br><br>⚡ Fun fact: I enjoy solving problems, playing chess, painting, and exploring new technologies!<br>
 
-<div align="center">
 
-<!-- 🌸 ANIMATED PINK HEADER -->
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/kundana082005) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kundanasribaliwada@gmail.com) 
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC0CB,50:F48FB1,100:DDA0DD&height=220&section=header&text=Kundana%20Sri%20Baliwada&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20ML%20Enthusiast%20%7C%20Developer&descAlignY=58&descSize=17&animation=twinkling"/>
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=plastic&logo=supabase&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=#00C7B7) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=plastic&logo=streamlit&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=plastic&logo=render&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=plastic&logo=Keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=kundanabaliwada&theme=graywhite&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=kundanabaliwada&theme=graywhite&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=kundanabaliwada&theme=graywhite&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-<!-- ✨ ANIMATED TYPING INTRODUCTION -->
-
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=23&pause=1000&color=F48FB1&center=true&vCenter=true&width=700&lines=Hello%2C+Welcome+to+my+GitHub!+%F0%9F%91%8B;Computer+Science+Undergraduate+%F0%9F%8E%93;AI+%26+ML+Enthusiast+%F0%9F%A4%96;Python+%26+Web+Developer+%F0%9F%92%BB;Always+Learning+and+Growing+%F0%9F%8C%B8" alt="Typing Animation"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/✨-Building%20Ideas%20Into%20Reality-F48FB1?style=for-the-badge"/>
-
-<br/><br/>
-
-<a href="https://github.com/kundanabaliwada">
-<img src="https://img.shields.io/badge/GitHub-kundanabaliwada-E8A0BF?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/kundana082005/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-F48FB1?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</div>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light)
 
 ---
+[![](https://komarev.com/ghpvc/?username=kundanabaliwada&icon=7&color=3)](https://visitcount.itsvg.in)
 
-<!-- 💗 ABOUT ME -->
-
-<h2 align="center">🌷 About Me</h2>
-
-<img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
-
-🎓 B.Tech Computer Science undergraduate specializing in **Artificial Intelligence and Machine Learning**.
-
-- 🔭 Currently working on AI/ML and Web Development projects.
-- 🌱 Exploring Machine Learning, Generative AI and Full Stack Development.
-- 💻 Interested in Python, SQL and building practical applications.
-- 🤝 Open to collaborating on Python, AI/ML and Web Development projects.
-- 💬 Ask me about Python, SQL, HTML, CSS, JavaScript and AI/ML fundamentals.
-- ♟️ I enjoy playing chess, painting and exploring new technologies.
-- ✨ Believe in learning by building and improving every day.
-
-<br clear="right"/>
-
----
-
-<!-- 🛠️ TECH STACK -->
-
-<h2 align="center">💻 My Tech Universe</h2>
-
-<h3 align="center">👩‍💻 Programming Languages</h3>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,c&theme=light" />
-
-<br/><br/>
-
-<h3>🌐 Web Development</h3>
-
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=light"/>
-
-<br/><br/>
-
-<h3>🗄️ Database and Tools</h3>
-
-<img src="https://skillicons.dev/icons?i=mysql,git,github&theme=light"/>
-
-<br/><br/>
-
-<h3>🤖 AI / ML and Libraries</h3>
-
-<img src="https://img.shields.io/badge/Scikit--Learn-F48FB1?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-E8A0BF?style=for-the-badge&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-DDA0DD?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-F48FB1?style=for-the-badge&logo=pandas&logoColor=white"/>
-
-</div>
-
----
-
-<!-- 🌸 PROJECTS -->
-
-<h2 align="center">🌸 Featured Projects</h2>
-
-<h3>🛍️ ShopEase – Mini E-commerce Website</h3>
-
-<div align="center">
-<img width="85%" src="https://img.shields.io/badge/Project-Frontend%20Development-F48FB1?style=for-the-badge"/>
-</div>
-
-A responsive mini e-commerce website developed using HTML, CSS and JavaScript.
-
-- 🛒 Dynamic shopping cart functionality.
-- 🔍 Product search and category filtering.
-- 🖥️ Product browsing and product details.
-- 📱 Responsive user interface.
-
-**Technologies:** HTML5 | CSS3 | JavaScript
-
-<h3>🌱 Environmental Monitoring – Air Quality Prediction</h3>
-
-<div align="center">
-<img width="85%" src="https://img.shields.io/badge/Project-Machine%20Learning-E8A0BF?style=for-the-badge"/>
-</div>
-
-A Machine Learning project focused on air quality prediction.
-
-- 🤖 Implemented a Random Forest Regressor.
-- 🌿 Worked with air quality data and NO2 AQI prediction.
-- 🐍 Used Python for model development.
-- 📊 Developed an application interface using Streamlit.
-
-**Technologies:** Python | Machine Learning | Scikit-learn | Streamlit
-
----
-
-<!-- 📊 GITHUB STATISTICS -->
-
-<h2 align="center">📊 My GitHub Statistics</h2>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kundanabaliwada&show_icons=true&theme=radical&hide_border=true&include_all_commits=true"/>
-
-<img width="49%" src="https://streak-stats.demolab.com?user=kundanabaliwada&theme=radical&hide_border=true"/>
-
-<br/><br/>
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kundanabaliwada&layout=compact&theme=radical&hide_border=true"/>
-
-</div>
-
----
-
-<!-- ✨ CONTRIBUTION ACTIVITY -->
-
-<h2 align="center">🌸 Contribution Activity</h2>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kundanabaliwada&bg_color=fff0f5&color=d87093&line=f48fb1&point=ff69b4&area=true&hide_border=true" width="100%"/>
-
-</div>
-
----
-
-<!-- 🌐 SOCIAL LINKS -->
-
-<h2 align="center">💌 Let's Connect</h2>
-
-<div align="center">
-
-<a href="https://github.com/kundanabaliwada">
-<img src="https://img.shields.io/badge/GitHub-F48FB1?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/kundana082005/">
-<img src="https://img.shields.io/badge/LinkedIn-E8A0BF?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:kundanasribaliwada@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-DDA0DD?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<!-- 💗 DEVELOPER QUOTE -->
-
-<h2 align="center">✨ A Little Motivation</h2>
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical"/>
-
-<br/><br/>
-
-### 🌸 Thanks for visiting my profile! 🌸
-
-**Keep Learning • Keep Building • Keep Growing**
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=kundanabaliwada&label=Profile%20Visitors&color=F48FB1&style=for-the-badge"/>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC0CB,50:F48FB1,100:DDA0DD&height=120&section=footer"/>
-
-</div>
-
-<!-- ═══════════════════════════════════════ -->
-<!--             END OF README              -->
-<!-- ═══════════════════════════════════════ -->
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->

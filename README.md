@@ -1,6 +1,6 @@
-## Hi there 👋
+## Hi there 👋🎀💗
 
-# 💫 About Me:
+#  About Me 🌸:
 🔭 I’m currently working on AI/ML and Web Development projects<br><br>👯 I’m looking to collaborate on Python, Web Development, and AI/ML projects<br><br>🤝 I’m looking for help with Machine Learning and Generative AI<br><br>🌱 I’m currently learning Python, Machine Learning, and Full Stack Development<br><br>💬 Ask me about Python, SQL, HTML, CSS, and AI/ML<br><br>⚡ Fun fact: I enjoy solving problems, playing chess, painting, and exploring new technologies!<br>
 
 
@@ -14,7 +14,7 @@
 ![](https://streak-stats.demolab.com/?user=kundanabaliwada&theme=graywhite&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=kundanabaliwada&theme=graywhite&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-### ✍️ Random Dev Quote
+### 🌷 Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light)
 
 ---
